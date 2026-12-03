@@ -15,7 +15,6 @@ public class TomDAOImpl implements TomDAO {
         this.sessionFactory = sessionFactory;
     }
 
-
     @Override
     public Tom getTom (int id) {
         return sessionFactory.getCurrentSession()
