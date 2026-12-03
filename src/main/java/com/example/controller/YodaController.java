@@ -13,6 +13,7 @@ import java.util.List;
 
 @Controller
 public class YodaController {
+
     private final YodaService yodaService;
 
     public YodaController (YodaService yodaService) {
@@ -58,7 +59,7 @@ public class YodaController {
     }
 
     @PostMapping ("/afterCreateYoda")
-    public String afterCreateYoda (@ModelAttribute ("Yoda") Yoda yoda) {
+    public String afterCreateYoda (@ModelAttribute ("yoda") Yoda yoda) {
         yodaService.createYoda(yoda);
         return "redirect:/getYoda?id="+yoda.getId();
     }
