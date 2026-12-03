@@ -5,7 +5,6 @@
     <title>Title</title>
 </head>
 <body>
-
 <c:forEach items = "${yodas}" var = "yoda">
 
     id = ${yoda.id} | name = ${yoda.name} |
@@ -16,8 +15,6 @@
 
 </c:forEach>
 <br>
-
 <a href = "${pageContext.request.contextPath}/createYoda">create</a>
-
 </body>
 </html>
