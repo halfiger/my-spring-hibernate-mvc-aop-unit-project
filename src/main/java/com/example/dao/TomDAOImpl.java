@@ -9,7 +9,9 @@ import java.util.List;
 
 @Repository
 public class TomDAOImpl implements TomDAO {
+
     private final SessionFactory sessionFactory;
+
     @Autowired
     public TomDAOImpl (SessionFactory sessionFactory) {
         this.sessionFactory = sessionFactory;
@@ -40,6 +42,4 @@ public class TomDAOImpl implements TomDAO {
     public void deleteTom (Tom tom) {
         sessionFactory.getCurrentSession().remove(tom);
     }
-
-
 }
