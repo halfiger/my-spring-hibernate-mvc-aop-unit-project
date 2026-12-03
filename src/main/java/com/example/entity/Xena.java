@@ -13,6 +13,6 @@ public class Xena {
     @GeneratedValue (strategy = GenerationType.IDENTITY)
     private Integer id;
     private String name;
-    private String description;
+    private String color;
     private int age;
 }
